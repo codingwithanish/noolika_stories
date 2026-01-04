@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Glossary and Quick Reference"
+---
+
 # Glossary and Quick Reference Guide
 
 This comprehensive reference section provides quick lookups for terms, identification tips, FAQs, and helpful comparison charts to support your understanding of saree making.

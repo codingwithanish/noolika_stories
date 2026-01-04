@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Dyeing Techniques"
+---
+
 # Dyeing Techniques: Bringing Color to Life
 
 Dyeing is the process of adding color to textile fibers, yarns, or fabrics. The timing and method of dyeing dramatically affect the final appearance, color depth, durability, and value of a saree.

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Weaving Techniques"
+---
+
 # Weaving Techniques: The Art of Thread Interlacing
 
 Weaving is the process of interlacing two sets of yarns—warp (lengthwise) and weft (crosswise)—to create fabric. The weaving technique determines the fabric's pattern, texture, strength, drape, and character.

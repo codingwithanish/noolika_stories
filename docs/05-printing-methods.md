@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Printing Methods"
+---
+
 # Printing Methods: Surface Pattern Application
 
 Printing is a **post-weaving technique** where designs are applied to the **surface of finished fabric** using dyes or inks. Unlike weaving (where patterns are created through thread interlacing) or dyeing (where entire yarns are colored), printing adds **localized patterns and motifs** to specific areas.

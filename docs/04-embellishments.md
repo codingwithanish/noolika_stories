@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Embellishments"
+---
+
 # Embellishments: Adding Dimension and Luxury
 
 Embellishments are decorative elements added to sarees to enhance their visual appeal and value. They add dimension, texture, shine, and artistry—transforming simple fabrics into festive and ceremonial wear.

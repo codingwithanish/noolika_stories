@@ -1,0 +1,66 @@
+# Jekyll Configuration for Noolika Stories - Saree Making Documentation
+
+title: "Noolika Stories"
+description: "A comprehensive guide to understanding saree making - from raw fiber to the finished drape"
+baseurl: "/noolika_stories" # Change this to your repository name
+url: "https://anishantony.github.io" # Change this to your GitHub username
+
+# Theme
+theme: minima
+# For GitHub Pages, you can also use: jekyll-theme-cayman, jekyll-theme-minimal, etc.
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Include/Exclude files
+include:
+  - "00-overview.md"
+  - "01-fibers-and-fabrics.md"
+  - "02-dyeing-techniques.md"
+  - "03-weaving-techniques.md"
+  - "04-embellishments.md"
+  - "05-printing-methods.md"
+  - "06-finishes-and-textures.md"
+  - "07-glossary.md"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# Collections (optional - for better organization)
+collections:
+  pages:
+    output: true
+    permalink: /:name
+
+# Navigation
+header_pages:
+  - 00-overview.md
+  - 01-fibers-and-fabrics.md
+  - 02-dyeing-techniques.md
+  - 03-weaving-techniques.md
+  - 04-embellishments.md
+  - 05-printing-methods.md
+  - 06-finishes-and-textures.md
+  - 07-glossary.md
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# SEO
+author: "Noolika Stories"
+twitter:
+  username: # your twitter username (optional)
+  card: summary
+
+# Social media
+social:
+  name: Noolika Stories
+  links: []

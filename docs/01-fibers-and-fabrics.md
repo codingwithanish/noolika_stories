@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Fibers and Fabrics"
+---
+
 # Fibers and Fabrics: The Foundation of Every Saree
 
 Fibers form the base of every saree, influencing how it feels, drapes, looks, and performs in different climates. Understanding fibers helps you choose the right saree for any occasion and appreciate the quality you're getting.

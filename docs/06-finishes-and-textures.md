@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Finishes and Textures"
+---
+
 # Finishes and Textures: Final Touches
 
 Finishes and textures are treatments and characteristics that affect the **final appearance and hand-feel** of saree fabric. Some are created during yarn preparation or weaving, while others are applied as post-weave treatments.

@@ -1,3 +1,8 @@
+---
+layout: default
+title: "Overview - The Saree Making Journey"
+---
+
 # The Saree Making Journey: A Complete Guide
 
 Welcome to the comprehensive guide on saree making! This documentation will take you through every step of how these beautiful garments are created, from raw fiber to the finished drape.

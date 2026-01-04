@@ -2,12 +2,11 @@
 
 title: "Noolika Stories"
 description: "A comprehensive guide to understanding saree making - from raw fiber to the finished drape"
-baseurl: "/noolika_stories" # Change this to your repository name
-url: "https://anishantony.github.io" # Change this to your GitHub username
+baseurl: "/noolika_stories"
+url: "https://codingwithanish.github.io"
 
-# Theme
-theme: minima
-# For GitHub Pages, you can also use: jekyll-theme-cayman, jekyll-theme-minimal, etc.
+# Theme - using remote theme for better GitHub Pages compatibility
+remote_theme: jekyll/minima
 
 # Build settings
 markdown: kramdown
@@ -53,6 +52,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-remote-theme
 
 # SEO
 author: "Noolika Stories"
